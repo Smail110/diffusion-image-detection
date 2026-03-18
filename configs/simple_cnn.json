@@ -1,0 +1,14 @@
+{
+  "train_dir": "data/train",
+  "val_dir": "data/test",
+  "img_size": 224,
+  "batch_size": 32,
+  "epochs": 15,
+  "lr": 0.001,
+  "seed": 42,
+  "num_workers": 0,
+  "best_model_path": "outputs/simple_cnn/best_cnn_auc.pt",
+  "history_csv_path": "outputs/simple_cnn/metrics_history.csv",
+  "best_predictions_csv": "outputs/simple_cnn/best_model_val_predictions.csv",
+  "best_summary_json": "outputs/simple_cnn/best_metrics_summary.json"
+}

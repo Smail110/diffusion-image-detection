@@ -1,0 +1,15 @@
+{
+  "train_dir": "data/train",
+  "val_dir": "data/test",
+  "img_size": 224,
+  "batch_size": 32,
+  "epochs": 15,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "num_workers": 0,
+  "best_model_path": "outputs/rgb_fft_cnn/best_rgb_fft_cnn_auc.pt",
+  "history_csv_path": "outputs/rgb_fft_cnn/metrics_history_rgb_fft.csv",
+  "best_predictions_csv": "outputs/rgb_fft_cnn/best_model_val_predictions_rgb_fft.csv",
+  "best_summary_json": "outputs/rgb_fft_cnn/best_metrics_summary_rgb_fft.json"
+}
